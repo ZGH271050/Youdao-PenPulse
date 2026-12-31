@@ -1,0 +1,9 @@
+{
+  "name": "性能监视",
+  "appid": "8001797697600126",
+  "version": "1.7.0",
+  "icon": "app_icon.png",
+  "quickjs": { "version": "20200705", "bigNum": false },
+  "single-js-bundle": true,
+  "dependencies": {}
+}
